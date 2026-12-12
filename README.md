@@ -38,8 +38,8 @@ Our goal is to make business data analysis more accessible, interactive, and ins
 
 ## Team
 
-HANIFA MEHER
-MISBA SK
+HANIFA MEHER |
+MISBA SK |
 NIKITHA S
 
 **DataSense AI – Don't just look at your data. Understand it. Explore it. Act on it.**
